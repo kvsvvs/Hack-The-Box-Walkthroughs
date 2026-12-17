@@ -908,3 +908,33 @@ The most important lesson was understanding why each command was being executed,
 This walkthrough documents my learning experience in an authorized Hack The Box lab.
 
 The techniques described here should only be used in environments where explicit permission has been granted.
+
+## Attack Methodology
+
+```mermaid
+flowchart TD
+
+    A[VPN Connectivity]
+    B[Network Reconnaissance]
+    C[Service Discovery]
+    D[Web Application Enumeration]
+    E[Packet Capture Analysis]
+    F[Sensitive Information Discovery]
+    G[Initial SSH Access]
+    H[Local Enumeration]
+    I[Privilege Escalation]
+    J[Root Access]
+
+    A --> B --> C --> D --> E --> F --> G --> H --> I --> J
+
+    style A fill:#166534,color:#fff
+    style B fill:#1d4ed8,color:#fff
+    style C fill:#1d4ed8,color:#fff
+    style D fill:#1d4ed8,color:#fff
+    style E fill:#7e22ce,color:#fff
+    style F fill:#b45309,color:#fff
+    style G fill:#0f766e,color:#fff
+    style H fill:#0f766e,color:#fff
+    style I fill:#b91c1c,color:#fff
+    style J fill:#166534,color:#fff
+```
